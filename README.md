@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Alejandro, software developer in Witten, Germany" width="100%" />
+<img src="assets/banner.svg" alt="Alejandro, software developer in Witten, Germany" />
 
 <br />
 
